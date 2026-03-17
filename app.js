@@ -58,13 +58,22 @@ function Products(){
 
 }
 //menubar
+let overlay = document.getElementById('overlay')
 let menubar = document.getElementById('menubar')
 function openmenubar(){
     menubar.style.top = '0'
-    menubar.style.transition = '1.5s ease-in-out'
+    menubar.style.transition = '1s ease-in-out'
+
+    overlay.classList.add('opacity-70')
+    overlay.classList.remove('opacity-0')
+
    
 }
 function closemenubar(){
     menubar.style.top = '-100%'
-    menubar.style.transition = '1.5s ease-in-out'
+    menubar.style.transition = '1s ease-in-out'
+
+    overlay.classList.remove('opacity-70')
+    overlay.classList.add('opacity-0')
+
 }

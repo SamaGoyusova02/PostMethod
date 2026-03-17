@@ -13,6 +13,7 @@
     --color-slate-700: oklch(37.2% 0.044 257.287);
     --color-slate-900: oklch(20.8% 0.042 265.755);
     --color-gray-900: oklch(21% 0.034 264.665);
+    --color-black: #000;
     --color-white: #fff;
     --spacing: 0.25rem;
     --text-xl: 1.25rem;
@@ -180,8 +181,17 @@
   }
 }
 @layer utilities {
+  .pointer-events-none {
+    pointer-events: none;
+  }
+  .absolute {
+    position: absolute;
+  }
   .fixed {
     position: fixed;
+  }
+  .inset-0 {
+    inset: calc(var(--spacing) * 0);
   }
   .top-0 {
     top: calc(var(--spacing) * 0);
@@ -189,8 +199,14 @@
   .top-\[-100\%\] {
     top: -100%;
   }
+  .z-4 {
+    z-index: 4;
+  }
   .z-30 {
     z-index: 30;
+  }
+  .z-40 {
+    z-index: 40;
   }
   .z-50 {
     z-index: 50;
@@ -231,29 +247,11 @@
   .h-\[100vh\] {
     height: 100vh;
   }
-  .h-\[px\] {
-    height: px;
-  }
-  .w-\[0px\] {
-    width: 0px;
-  }
-  .w-\[2\] {
-    width: 2;
-  }
-  .w-\[50px\] {
-    width: 50px;
-  }
   .w-\[60px\] {
     width: 60px;
   }
   .w-\[80px\] {
     width: 80px;
-  }
-  .w-\[100\%\] {
-    width: 100%;
-  }
-  .w-\[110px\] {
-    width: 110px;
   }
   .w-\[120px\] {
     width: 120px;
@@ -269,9 +267,6 @@
   }
   .w-\[300px\] {
     width: 300px;
-  }
-  .w-\[400px\] {
-    width: 400px;
   }
   .w-full {
     width: 100%;
@@ -362,26 +357,17 @@
   .bg-\[\#0c3a35\] {
     background-color: #0c3a35;
   }
-  .bg-\[\#1b1a35\] {
-    background-color: #1b1a35;
-  }
-  .bg-\[\#00224f\] {
-    background-color: #00224f;
-  }
-  .bg-\[\#10222c\] {
-    background-color: #10222c;
-  }
   .bg-\[\#11232c\] {
     background-color: #11232c;
   }
   .bg-\[\#044839\] {
     background-color: #044839;
   }
-  .bg-\[\#fede00\] {
-    background-color: #fede00;
-  }
   .bg-\[white\] {
     background-color: white;
+  }
+  .bg-black {
+    background-color: var(--color-black);
   }
   .bg-white {
     background-color: var(--color-white);
@@ -487,15 +473,6 @@
   .text-\[\#16b995\] {
     color: #16b995;
   }
-  .text-\[\#00224f\] {
-    color: #00224f;
-  }
-  .text-\[\#044839\] {
-    color: #044839;
-  }
-  .text-\[\#fede00\] {
-    color: #fede00;
-  }
   .text-white {
     color: var(--color-white);
   }
@@ -505,28 +482,21 @@
   .underline {
     text-decoration-line: underline;
   }
-  .shadow-\[0\] {
-    --tw-shadow: 0;
-    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  .opacity-0 {
+    opacity: 0%;
   }
-  .shadow-\[0_0_5px_\#16b995\] {
-    --tw-shadow: 0 0 5px var(--tw-shadow-color, #16b995);
-    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  .opacity-70 {
+    opacity: 70%;
+  }
+  .opacity-79 {
+    opacity: 79%;
   }
   .shadow-\[0_0_15px_\#16b995\] {
     --tw-shadow: 0 0 15px var(--tw-shadow-color, #16b995);
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
-  .shadow-\[0_0_25px_\#004b3a\] {
-    --tw-shadow: 0 0 25px var(--tw-shadow-color, #004b3a);
-    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
-  }
   .shadow-\[0_0_25px_\#16b995\] {
     --tw-shadow: 0 0 25px var(--tw-shadow-color, #16b995);
-    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
-  }
-  .shadow-\[0_0_45px_\#004b3a\] {
-    --tw-shadow: 0 0 45px var(--tw-shadow-color, #004b3a);
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
   .shadow-\[0_0_45px_\#16b995\] {
@@ -563,24 +533,10 @@
     --tw-ease: var(--ease-in-out);
     transition-timing-function: var(--ease-in-out);
   }
-  .hover\:scale-\[1\.1\] {
-    &:hover {
-      @media (hover: hover) {
-        scale: 1.1;
-      }
-    }
-  }
   .hover\:scale-\[1\.03\] {
     &:hover {
       @media (hover: hover) {
         scale: 1.03;
-      }
-    }
-  }
-  .hover\:scale-\[1\.06\] {
-    &:hover {
-      @media (hover: hover) {
-        scale: 1.06;
       }
     }
   }
