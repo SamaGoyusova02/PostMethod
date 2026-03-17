@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PostFetchApi</title>
+     <link href="src/output.css" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-gradient-to-br from-gray-900 to-emerald-900 bg-no-repeat h-[100vh] ">
+    <header>
+        <!--Menubar-->
+        <div id="menubar" class="bg-gradient-to-br from-gray-900 to-emerald-900 w-full h-[40vh] fixed top-[-100%] z-50">
+            <div onclick="closemenubar()" class="flex justify-end pr-3 pt-3"><i class="fa-solid fa-xmark text-2xl text-[#16b995]"></i></div>
+                    <ul class="flex flex-col text-white gap-4 pl-2 pt-6 justify-center items-center">
+                    <li class="text-[#16b995] rounded-[20px] pb-1 shadow-[0_0_25px_#16b995] hover:scale-[1.03] duration-300 ease-in-out w-[290px] h-[36px] flex justify-center items-center"  onclick="Products()" >Products</li>
+                    <li class="text-[#16b995] rounded-[20px] pb-1 shadow-[0_0_25px_#16b995] hover:scale-[1.03] duration-300 ease-in-out w-[290px] h-[36px] flex justify-center items-center">Home</li>
+                    <li class="text-[#16b995] rounded-[20px] pb-1 shadow-[0_0_25px_#16b995] hover:scale-[1.03] duration-300 ease-in-out w-[290px] h-[36px] flex justify-center items-center">About</li>
+                    <li class="text-[#16b995] rounded-[20px] pb-1 shadow-[0_0_25px_#16b995] hover:scale-[1.03] duration-300 ease-in-out w-[290px] h-[36px] flex justify-center items-center">Contact</li>
+        </ul>
+        </div>
+        <!--Header-->
+       <div class="flex justify-between px-6 lg:px-0 lg:justify-around items-center bg-[#0c3a35] fixed top-0 w-full z-30">
+         <img class="w-[80px]" src="logoe.png" alt="logoe"/>
+        <ul class="flex text-white gap-7 hidden md:flex lg:flex">
+            <li class="text-[#16b995] rounded-[20px] pb-1 shadow-[0_0_25px_#16b995] hover:scale-[1.03] duration-300 ease-in-out w-[120px] h-[36px] flex justify-center items-center"  onclick="Products()" >Products</li>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+        <input class="bg-[white] w-[250px] h-[36px] rounded-[30px] pl-2 hidden md:block lg:block" type="search" placeholder="Search ..."/>
+        <div onclick="openmenubar()" class="w-[60px] h-[40px] shadow-[0_0_25px_#16b995] flex justify-center items-center rounded-[7px] md:hidden lg:hidden"><i id="icon" class="fa-solid fa-bars-staggered text-[#16b995] text-2xl"></i></div>
+       </div>
+    </header>
+
+
+<div class="flex justify-center items-center gap-20 mt-15 pt-[100px] px-2 lg:px-0">
+        <div class=" bg-[#11232c] backdrop-blur-xl w-full lg:w-[400px] flex flex-col justify-center items-center gap-5 py-15 rounded-tl-[30px] rounded-br-[30px] shadow-[0_0_45px_#16b995] hover:scale-[1.03] duration-300 ease-in-out">
+        <input class="w-[300px] bg-white border h-[50px] border-[#00224f] rounded-[10px] pl-2 " id="title" type="text" placeholder="Məhsul adın daxil et"/>
+        <input class="w-[300px] bg-white border h-[50px] rounded-[10px] pl-2 " id="category" type="text" placeholder="Məhsul kateqoriyasın daxil et"/>
+        <input class="w-[300px] bg-white border h-[50px] rounded-[10px] pl-2 " id="price" type="number" placeholder="Qiymət"/>
+        <input class="w-[300px] bg-white border h-[50px] rounded-[10px] pl-2 " id="about" type="text" placeholder="Məhsul haqqında"/>
+        <input class="w-[300px] bg-white border h-[50px] rounded-[10px] pl-2 " id="picture" type="url" placeholder="Məhsul şəkil url'in daxil et"/>
+        <button onclick="ElaveET()" class="bg-[#044839] w-[130px] h-[40px] mt-5 text-[#16b995] rounded-[20px] shadow-[0_0_15px_#16b995] " type="submit">Submit</button>
+       
+    </div>
+
+        
+</div>
+
+
+
+    <script src="app.js"></script>
+</body>
+</html>
